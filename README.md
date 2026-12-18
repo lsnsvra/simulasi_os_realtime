@@ -32,7 +32,3 @@ pip install -r requirements.txt
    python main.py --auto --quantum 4 --frames 4 --open
    ```
 
-## Catatan Penting untuk Presentasi
-- Setiap eksekusi otomatis tersimpan ke **subfolder ber-timestamp** di dalam `output/` (contoh: `output/run_20261219_083012_full/`), sehingga **tidak pernah menimpa hasil laporan sebelumnya**.
-- Pemindaian berkas `disk_scheduling.py` **tidak menyentuh** folder pribadi (`Documents`/`Desktop`/`Downloads`). Berkas diambil dari folder proyek ini terlebih dahulu (minimal 8 file sudah tersedia di paket ini), dengan *fallback* aman ke folder *standard library* Python jika diperlukan.
-- Tekan `Ctrl+C` kapan saja untuk berhenti dengan rapi.
