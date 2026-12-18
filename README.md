@@ -10,7 +10,7 @@ Program simulasi 4 modul utama Sistem Operasi berbasis data nyata (*live telemet
 - `bankers_algorithm.py` — Safety Algorithm & simulasi *Resource Request* berulang berbasis RAM, Thread, dan Handle.
 - `disk_scheduling.py` — Simulasi FCFS, SSTF, SCAN, dan C-SCAN berbasis metadata berkas nyata (`SHA-256(st_ino:size)`).
 - `requirements.txt` — Daftar dependensi (`psutil`, `matplotlib`).
-- `README.md` — Panduan cepat penggunaan dan presentasi.
+- `README.md` — Panduan cepat penggunaan.
 
 ## Instalasi (Sekali Saja)
 ```bash
@@ -18,7 +18,7 @@ pip install -r requirements.txt
 ```
 
 ## Cara Menjalankan
-1. **Menu Interaktif (disarankan saat presentasi):**
+1. **Menu Interaktif:**
    ```bash
    python main.py
    ```
